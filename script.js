@@ -149,12 +149,6 @@ function quizeselfrating(){
 
 let currentPage=1
 
-function sendAnswers(){
-  let q1data=document.querySelector('input[name="q1"]:checked');
-  if (q1data){
-    console.log(q1data.value);
-  }
-}
 function prevPage(){
   if (currentPage!=1){
     document.getElementById('div_q'+currentPage).style.display='none';
@@ -167,5 +161,23 @@ function nextPage(){
     document.getElementById('div_q'+currentPage).style.display='none';
     currentPage+=1;
     document.getElementById('div_q'+currentPage).style.display='block';
+  }
+}
+
+function sendAnswers(){
+  let quizAnswers=[
+    document.querySelector('input[name="q1"]:checked'),
+    document.querySelector('input[name="q2"]:checked'),
+    document.querySelector('input[name="q3"]:checked'),
+  ];
+
+  for(let i=0;i<quizAnswers.length;i++){
+    if(!quizAnswers[i]){
+      alert("Nincs kitöltve a "+(i+1)+" kérdés.");
+      break;
+    }
+  }
+  if (quizAnswers[0]){
+    console.log(q1data.value);
   }
 }
