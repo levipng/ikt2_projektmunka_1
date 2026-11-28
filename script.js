@@ -144,3 +144,28 @@ function quizeselfrating(){
   }
   console.log(slider_input.value)
 }
+
+//QUIZE ################
+
+let currentPage=1
+
+function sendAnswers(){
+  let q1data=document.querySelector('input[name="q1"]:checked');
+  if (q1data){
+    console.log(q1data.value);
+  }
+}
+function prevPage(){
+  if (currentPage!=1){
+    document.getElementById('div_q'+currentPage).style.display='none';
+    currentPage-=1;
+    document.getElementById('div_q'+currentPage).style.display='block';
+  }
+}
+function nextPage(){
+  if(currentPage!=3){
+    document.getElementById('div_q'+currentPage).style.display='none';
+    currentPage+=1;
+    document.getElementById('div_q'+currentPage).style.display='block';
+  }
+}

@@ -255,16 +255,38 @@
           />
         </div>
       </section>
-      <div style="display: none;">
-        <div style="display: block;">
+      <div>
+        <div id="div_q1" style="display: block;">
           <p>
             Kérdés 1.
           </p>
-            <input type="radio" name="q1" id="q1a" value="a"><span>Válasz a</span>
-            <input type="radio" name="q1" id="q1b" value="b"><span>Válasz b</span>
-            <input type="radio" name="q1" id="q1c" value="c"><span>Válasz c</span>
-            <input type="radio" name="q1" id="q1d" value="d"><span>Válasz d</span>
+            <input type="radio" name="q1" id="q1a" value=1><span>Válasz 1a</span>
+            <input type="radio" name="q1" id="q1b" value=0><span>Válasz 1b</span>
+            <input type="radio" name="q1" id="q1c" value=0><span>Válasz 1c</span>
+            <input type="radio" name="q1" id="q1d" value=0><span>Válasz 1d</span>
         </div>
+        <div id="div_q2" style="display: none;">
+          <p>
+            Kérdés 2.
+          </p>
+            <input type="radio" name="q2" id="q2a" value=0><span>Válasz 2a</span>
+            <input type="radio" name="q2" id="q2b" value=1><span>Válasz 2b</span>
+            <input type="radio" name="q2" id="q2c" value=0><span>Válasz 2c</span>
+            <input type="radio" name="q2" id="q2d" value=0><span>Válasz 2d</span>
+        </div>
+        <div id="div_q3" style="display: none;">
+          <p>
+            Kérdés 3.
+          </p>
+            <input type="radio" name="q3" id="q3a" value=0><span>Válasz 3a</span>
+            <input type="radio" name="q3" id="q3b" value=0><span>Válasz 3b</span>
+            <input type="radio" name="q3" id="q3c" value=1><span>Válasz 3c</span>
+            <input type="radio" name="q3" id="q3d" value=0><span>Válasz 3d</span>
+        </div>
+
+        <button onclick="prevPage();">prev</button>
+        <button onclick="nextPage();">next</button>
+        <button onclick="sendAnswers();">send</button>
       </div>
     </main>
     <footer class="footer mt-5 py-2 bg-dark" data-bs-theme="dark">
